@@ -210,3 +210,8 @@ ENV/
 client_id.json
 *.token
 *.credentials
+
+# Workbench storage
+/data/
+/colab/output/*
+!/colab/output/.gitkeep

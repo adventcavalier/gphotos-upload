@@ -1,0 +1,10 @@
+layers:
+  00_landing: cold
+  01_bronze: cold
+  02_silver: hot
+  03_gold: hot
+  99_archive: cold
+
+gdrive_sync:
+  scope: personal
+  enabled: true
