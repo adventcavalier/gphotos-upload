@@ -1,0 +1,36 @@
+# Workbench external storage and generated runtime state
+/storage/
+/scratch/
+/data/
+/outputs/
+/runs/
+/tmp/
+/.cache/
+/.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+/.ipynb_checkpoints/
+/.next/
+/node_modules/
+/.venv/
+/.venv-cpu/
+/.venv-gpu/
+
+# Workbench storage/scratch exclusions
+/storage
+/scratch
+/data
+/outputs
+/runs
+/tmp
+/.cache
+/.pytest_cache
+/.mypy_cache
+/.ruff_cache
+/.ipynb_checkpoints
+/.next
+/node_modules
+/.venv
+/.venv-cpu
+/.venv-gpu
+/*.local-pre-storage-migration-*
